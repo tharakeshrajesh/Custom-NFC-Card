@@ -1,0 +1,10 @@
+Qty,Value,Footprint,Cost (USD)
+3,Capacitor 68nF,Capacitor_SMD:C_0603_1608Metric,0.03
+1,Capacitor 100nF,Capacitor_SMD:C_0603_1608Metric,0.01
+2,LED <2V,LED_SMD:LED_0603_1608Metric,0.06
+2,Resistor 1k,Resistor_SMD:R_0603_1608Metric,0.02
+2,Resistor 10k,Resistor_SMD:R_0603_1608Metric,0.02
+1,Resistor 4.7M,Resistor_SMD:R_0603_1608Metric,0.01
+1,NT3H2111W0FHKH,NFC:NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,0.62
+1,74AUP1G14,Package_TO_SOT_SMD:SOT-353_SC-70-5,0.22
+1,74AUP1G74,Package_SO:VSSOP-8_2.3x2mm_P0.5mm,0.43
